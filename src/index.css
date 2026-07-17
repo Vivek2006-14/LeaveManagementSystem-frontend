@@ -1,0 +1,66 @@
+:root {
+  /* Core brand gradient */
+  --grad-start: #6d28d9;   /* violet */
+  --grad-mid: #a21caf;     /* fuchsia */
+  --grad-end: #db2777;     /* pink */
+
+  --primary: #7c3aed;      /* violet-600 */
+  --primary-dark: #5b21b6; /* violet-800 */
+  --primary-light: #a78bfa;
+
+  --secondary: #0891b2;    /* cyan-600 */
+  --accent: #f59e0b;       /* amber-500 */
+
+  --success: #059669;
+  --success-bg: #d1fae5;
+  --danger: #e11d48;
+  --danger-bg: #ffe4e6;
+  --warning: #d97706;
+  --warning-bg: #fef3c7;
+  --info: #2563eb;
+  --info-bg: #dbeafe;
+  --muted-bg: #f1f5f9;
+
+  --surface: #ffffff;
+  --surface-alt: #faf8ff;
+  --text: #1e1b2e;
+  --text-muted: #6b6480;
+  --border: #e6e0f5;
+
+  /* Role accent colors */
+  --role-employee: #0891b2;
+  --role-manager: #d97706;
+  --role-admin: #9333ea;
+
+  --shadow-sm: 0 1px 3px rgba(76, 29, 149, 0.08);
+  --shadow-md: 0 6px 20px rgba(88, 28, 135, 0.12);
+  --shadow-lg: 0 16px 40px rgba(88, 28, 135, 0.18);
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+  background:
+    radial-gradient(1200px 600px at 0% 0%, rgba(124, 58, 237, 0.10), transparent 60%),
+    radial-gradient(1000px 600px at 100% 0%, rgba(219, 39, 119, 0.10), transparent 55%),
+    radial-gradient(900px 700px at 50% 100%, rgba(8, 145, 178, 0.08), transparent 60%),
+    #f7f5fc;
+  color: var(--text);
+  min-height: 100vh;
+}
+
+a { color: var(--primary); }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--grad-start), var(--grad-end));
+  border-radius: 10px;
+}
